@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-umber: #241c16;
+  --color-umber-2: #2a211b;
+  --color-umber-3: #1c1611;
+  --color-ivory: #efe8dc;
+  --color-washi: #f7f3ec;
+  --color-ink: #2f2a26;
+  --color-walnut: #4a3528;
+  --color-bordeaux: #6e2b2b;
+  --color-brass: #b08d57;
+  --color-brass-light: #c9a66b;
+
+  --font-mincho: var(--font-shippori), "Hiragino Mincho ProN", serif;
+  --font-gothic: var(--font-noto-serif), "游明朝", "Yu Mincho", YuMincho,
+    "Hiragino Mincho ProN", serif;
+
+  --animate-hero-drift: hero-drift 14s ease-out both;
+
+  @keyframes hero-drift {
+    from {
+      transform: scale(1.06);
+    }
+    to {
+      transform: scale(1);
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-umber);
+  color: var(--color-ivory);
+  font-family: var(--font-gothic);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--color-brass-light);
+}
